@@ -1,4 +1,4 @@
 
 // export const  API_URL="http://localhost:4000"
 
-const API_URL="https://backend-food-nodejs.onrender.com"
+ export const API_URL="https://backend-food-nodejs.onrender.com"
